@@ -18,6 +18,32 @@
     <main>
       <section id="ilanlar-bolumu">
         <h2>İlanlar</h2>
+        <div id="suzgec" aria-label="İlan süzgeçleri">
+          <label>
+            Alan
+            <select id="filtre-alan">
+              <option value="tum">Tümü</option>
+              <option value="on-yuz">Ön yüz</option>
+              <option value="arka-uc">Arka uç</option>
+              <option value="veri">Veri</option>
+              <option value="sistem">Sistem</option>
+            </select>
+          </label>
+
+          <label>
+            Tür
+            <select id="filtre-tur">
+              <option value="tum">Tümü</option>
+              <option value="staj">Staj</option>
+              <option value="is">İş</option>
+            </select>
+          </label>
+
+          <label>
+            Arama
+            <input id="arama" type="search" placeholder="Pozisyon, firma veya şehir…" />
+          </label>
+        </div>
         <p id="durum" role="status"></p>
         <ul id="ilanlar"></ul>
       </section>
