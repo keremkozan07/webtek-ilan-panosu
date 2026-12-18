@@ -72,7 +72,7 @@ function ciz(liste) {
 }
 
 function suz() {
-  const alan = $("#filtre-alan")?.value ?? "tum";
+  const alan = $("#alan")?.value ?? "tum";
   const tur = $("#filtre-tur")?.value ?? "tum";
   const aranan = ($("#arama")?.value ?? "").trim().toLocaleLowerCase("tr");
 
@@ -89,7 +89,7 @@ function suz() {
   ciz(sonuc);
 }
 
-$("#filtre-alan")?.addEventListener("change", suz);
+$("#alan")?.addEventListener("change", suz);
 $("#filtre-tur")?.addEventListener("change", suz);
 $("#arama")?.addEventListener("input", suz);
 
