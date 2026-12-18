@@ -132,4 +132,13 @@ footer {
   padding: 1rem;
   background: var(--acik);
 }
+.kart .basvur {
+  margin-top: 0.75rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--cerceve);
+  border-radius: 6px;
+  background: var(--acik);
+  color: var(--metin);
+  cursor: pointer;
+}
 }

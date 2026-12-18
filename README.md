@@ -9,7 +9,8 @@
 - Veri ve kartlar: `ilanlar.json` içine 10 ilan ekledim ve `app.js` ile `fetch` üzerinden kartları ekrana bastım.
 - Süzgeç ve arama: Alan, tür ve arama kutusuyla listeyi anlık filtreledim.
 - Detay paneli: Seçilen ilanın detayını gösterip formdaki ilgi alanını otomatik eşleştirdim.
-- Yayın ve temizlik: Konsoldaki `favicon.ico` 404 uyarısını giderdim, farklı ekran genişliklerini ve ağ yanıtlarını kontrol ettim.
+- Başvuracaklarım listesi: Kartlara ekle/çıkar düğmesi, `localStorage` kaydı ve sayaç ekledim.
+- Yayın ve temizlik: Konsoldaki `favicon.ico` 404 uyarısını giderdim, ağ ve ekran kontrollerini yaptım.
 
 ## Yapay Zekâ Kullanımı
-- Kod boşluklarını tamamlamak, süzgeç ve detay mantığını kurmak, hataları ayıklamak ve teslim adımlarını netleştirmek için yapay zekâdan destek aldım.
+- Kod boşluklarını tamamlamak, süzgeç/detay ve `localStorage` mantığını kurmak, hataları ayıklamak ve teslim adımlarını netleştirmek için yapay zekâdan destek aldım.
