@@ -75,4 +75,42 @@ function suz() {
 $("#filtre-alan")?.addEventListener("change", suz);
 $("#filtre-tur")?.addEventListener("change", suz);
 $("#arama")?.addEventListener("input", suz);
+function detayGoster(ilan) {
+  const kutu = $("#detay");
+  if (!kutu) return;
+
+  kutu.replaceChildren();
+
+  const baslik = document.createElement("h3");
+  baslik.textContent = ilan.pozisyon;
+
+  const firma = document.createElement("p");
+  firma.textContent = `${ilan.firma} · ${ilan.sehir}`;
+
+  const bilgi = document.createElement("p");
+  bilgi.textContent =
+    `${ALAN_ADI[ilan.alan] ?? ilan.alan} · ` +
+    `${ilan.tur === "staj" ? "Staj" : "İş"} · son başvuru ${ilan.sonBasvuru}`;
+
+  const aciklama = document.createElement("p");
+  aciklama.textContent = ilan.aciklama;
+
+  kutu.append(baslik, firma, bilgi, aciklama);
+
+  const ilgiAlani = document.querySelector("#ilgi-alani");
+  if (ilgiAlani) {
+    ilgiAlani.value = ilan.alan;
+  }
+}
+
+$("#ilanlar")?.addEventListener("click", (event) => {
+  const kartEleman = event.target.closest(".kart");
+  if (!kartEleman) return;
+
+  const id = Number(kartEleman.dataset.id);
+  const secilen = ilanlar.find((item) => item.id === id);
+  if (secilen) {
+    detayGoster(secilen);
+  }
+});
 baslat();
