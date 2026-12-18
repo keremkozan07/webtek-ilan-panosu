@@ -141,5 +141,13 @@ footer {
   color: var(--metin);
   cursor: pointer;
 }
-#liste-sayisi { margin-left: 12px; font-weight: normal; }
+.ilanlar-baslik {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+#liste-sayisi {
+  font-weight: normal;
+}
 }
